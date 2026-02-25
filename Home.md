@@ -1,0 +1,2 @@
+Welcome to the travailgame wiki!
+la limite des generateurs est une bonne idée mais je pense quelle est beaucoup trop basse. il faudrais fait minimun *10. et si tu as d'autre idée pour rendre le jeux encore mieux !
